@@ -1,7 +1,11 @@
-# RNN-Based Sequence Modeling and Prediction 📊🧠
+# RNN-Based Movie Review Sentiment Analysis 🎬🧠
 Exploring the power of Recurrent Neural Networks (RNNs) for sequence data!
 
-This project demonstrates the use of Recurrent Neural Networks (RNNs) for sequence modeling and prediction tasks. RNNs are a class of neural networks designed to handle sequential data, making them ideal for applications like time series forecasting, text generation, and more. This repository provides a clear implementation of RNNs, along with tools for training, evaluating, and visualizing results on sequential datasets.
+# 📌 Project Overview
+
+This project demonstrates the implementation of a Recurrent Neural Network (RNN) for movie review sentiment classification. The model processes textual reviews and predicts whether a review expresses a positive or negative sentiment.
+
+RNNs are designed to process sequential data by learning patterns and relationships within sequences, making them useful for Natural Language Processing (NLP) tasks such as sentiment analysis, text classification, and language modeling.
 
 # Features ✨
 RNN Implementation: A hands-on implementation of Recurrent Neural Networks.
